@@ -16,7 +16,8 @@ Esta mini-investigación analiza la relación entre el estrés académico y el b
 
 ## Representación gráfica
 
-![Frecuencia del estrés académico](grafico_frecuencia.png)
+![Frecuencia del estrés académico](grafico_frecuencia.png.png)
+
 
 ## Propuesta de intervención desde el Trabajo Social
 
@@ -24,8 +25,8 @@ Desarrollar talleres de gestión emocional, organización del tiempo y difusión
 
 ## Documentación
 
-- [Informe de investigación en PDF](informe.pdf)
-- [Datos anonimizados en CSV](datos.csv)
+- [Informe de investigación en PDF](Informe.pdf)
+- [Datos anonimizados en CSV](datos.csv.csv)
 - [Presentación de la investigación](https://gamma.app/docs/Estres-academico-y-bienestar-emocional-l97wvacmrmjsyt9)
 
 ## Autoría
